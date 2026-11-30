@@ -1,0 +1,8 @@
+# This repository stores download artifacts as GitHub Release assets.
+# Do not commit installers, source, keys, or .env files.
+.env
+*.dmg
+*.zip
+*.app
+eddsa-private-key
+tester-provision.env
